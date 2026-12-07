@@ -1,1 +1,126 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Christian Enlightenment | Seeking Truth</title>
+
+    <meta name="description" content="Christian Enlightenment is dedicated to studying Scripture, understanding the one God, Jesus the Messiah, and the Kingdom of God.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Christian Enlightenment</h1>
+        <p>The Holy Spirit Is God</p>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#mission">Our Mission</a>
+            <a href="#beliefs">Our Beliefs</a>
+            <a href="#scripture">Scripture</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <h2>Seeking Truth Through Scripture</h2>
+
+            <p>
+                Welcome to Christian Enlightenment.
+                A place dedicated to understanding the Word of God,
+                examining biblical teachings, and seeking the truth
+                through Scripture.
+            </p>
+        </section>
+
+        <section id="mission">
+            <h2>Our Mission</h2>
+
+            <p>
+                Our mission is to return to the biblical foundations
+                of faith, examine the Scriptures in their historical
+                and Hebrew context, and distinguish God's Word from
+                traditions established by men.
+            </p>
+
+            <p>
+                We encourage independent study, thoughtful questions,
+                and a sincere search for understanding.
+            </p>
+        </section>
+
+        <section id="beliefs">
+            <h2>What We Believe</h2>
+
+            <h3>One God</h3>
+            <p>
+                We believe there is one God, the Father.
+                God is Spirit, and the Holy Spirit is God.
+            </p>
+
+            <h3>Jesus Christ, the Son of God</h3>
+            <p>
+                We believe Jesus is the Son of God, the promised
+                Messiah, Redeemer, and the one through whom God
+                brought His message of salvation.
+            </p>
+
+            <h3>The Holy Spirit</h3>
+            <p>
+                We believe the Holy Spirit is God's Spirit,
+                not a separate God or a separate divine being.
+            </p>
+
+            <h3>The Kingdom of God</h3>
+            <p>
+                We believe Jesus called humanity to repentance
+                and to seek the Kingdom of God.
+            </p>
+
+            <h3>Worship in Spirit and Truth</h3>
+            <p>
+                We believe true worship must be directed toward God
+                in spirit and in truth.
+            </p>
+        </section>
+
+        <section id="scripture">
+            <h2>Foundations of Scripture</h2>
+
+            <ul>
+                <li>Deuteronomy 6:4 - The Lord is One.</li>
+                <li>John 4:23-24 - God is Spirit.</li>
+                <li>John 3:16-17 - God sent His Son.</li>
+                <li>Matthew 3:16-17 - The baptism of Jesus.</li>
+                <li>Matthew 4:17 - Repent, for the Kingdom of Heaven is at hand.</li>
+                <li>Matthew 6:9-10 - The Kingdom and will of God.</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Join the Search for Truth</h2>
+
+            <p>
+                Examine the Scriptures. Ask questions.
+                Seek understanding. Let truth guide your faith.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Christian Enlightenment</p>
+        <p>The Holy Spirit Is God</p>
+        <p>&copy; 2026 Christian Enlightenment</p>
+    </footer>
+
+</body>
+</html>
+
