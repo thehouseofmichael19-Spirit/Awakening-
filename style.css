@@ -1,0 +1,240 @@
+
+/* =================================
+   CHRISTIAN ENLIGHTENMENT
+   Golden Kingdom Theme
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #fff8df;
+    line-height: 1.8;
+
+    /* Twilight sky and golden horizon */
+    background:
+        radial-gradient(ellipse at 50% 85%,
+            rgba(255, 205, 104, 0.9),
+            transparent 35%),
+        radial-gradient(ellipse at 15% 20%,
+            rgba(117, 111, 177, 0.45),
+            transparent 35%),
+        radial-gradient(ellipse at 85% 15%,
+            rgba(94, 103, 164, 0.4),
+            transparent 35%),
+        linear-gradient(
+            180deg,
+            #111633 0%,
+            #34365e 25%,
+            #80618a 48%,
+            #d49a66 72%,
+            #f2c77c 100%
+        );
+
+    background-attachment: fixed;
+}
+
+/* =================================
+   SPARKLING TWILIGHT SKY
+================================= */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+
+    background-image:
+        radial-gradient(circle, white 1px, transparent 2px),
+        radial-gradient(circle, #ffe6a5 1.5px, transparent 2px),
+        radial-gradient(circle, #ffffff 1px, transparent 2px),
+        radial-gradient(circle, #f8d88c 2px, transparent 3px);
+
+    background-size:
+        97px 113px,
+        157px 137px,
+        211px 179px,
+        263px 223px;
+
+    background-position:
+        10px 20px,
+        55px 75px,
+        110px 30px,
+        170px 100px;
+
+    opacity: 0.8;
+}
+
+/* =================================
+   HEADER AND NAVIGATION
+================================= */
+
+header {
+    text-align: center;
+    padding: 45px 20px 30px;
+
+    background: linear-gradient(
+        180deg,
+        rgba(14, 19, 46, 0.88),
+        rgba(35, 34, 67, 0.65)
+    );
+
+    border-bottom: 2px solid #e8c477;
+}
+
+header h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    color: #ffdf99;
+    letter-spacing: 3px;
+
+    text-shadow:
+        0 0 10px #f6d68b,
+        0 0 25px #e4aa55;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #fff1c7;
+    font-style: italic;
+    margin: 10px 0 25px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: #ffe6a9;
+    text-decoration: none;
+    padding: 8px 15px;
+    border: 1px solid rgba(239, 201, 130, 0.55);
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #d6ad65;
+    color: #201c32;
+    box-shadow: 0 0 15px #f9d68f;
+}
+
+/* =================================
+   MAIN CONTENT
+================================= */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+section {
+    margin: 35px 0;
+    padding: 35px;
+
+    background: rgba(24, 27, 52, 0.78);
+
+    border: 1px solid rgba(238, 199, 124, 0.55);
+    border-radius: 8px;
+
+    box-shadow:
+        0 8px 30px rgba(20, 15, 30, 0.3),
+        inset 0 0 20px rgba(255, 213, 140, 0.06);
+}
+
+section h2 {
+    color: #ffdc91;
+    font-size: 2rem;
+    margin-bottom: 20px;
+
+    text-shadow: 0 0 12px rgba(255, 204, 111, 0.5);
+}
+
+section h3 {
+    color: #f4ca7b;
+    font-size: 1.35rem;
+    margin: 25px 0 8px;
+}
+
+section p {
+    color: #fff5df;
+    font-size: 1.08rem;
+    margin-bottom: 15px;
+}
+
+section ul {
+    padding-left: 25px;
+}
+
+section li {
+    margin-bottom: 12px;
+    color: #fff0d2;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    text-align: center;
+    padding: 35px 20px;
+
+    background: rgba(15, 19, 43, 0.94);
+
+    border-top: 2px solid #e7c176;
+
+    color: #f9dda5;
+}
+
+footer p {
+    margin: 6px 0;
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 650px) {
+
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        letter-spacing: 1px;
+    }
+
+    nav {
+        gap: 8px;
+    }
+
+    nav a {
+        padding: 7px 10px;
+        font-size: 0.9rem;
+    }
+
+    main {
+        padding: 15px 10px;
+    }
+
+    section {
+        padding: 22px 18px;
+        margin: 20px 0;
+    }
+
+    section h2 {
+        font-size: 1.6rem;
+    }
+}
