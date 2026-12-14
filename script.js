@@ -117,7 +117,7 @@
 
             var twinkle = reduceMotion.matches
     ? 1
-    : 0.20 + 0.85 *
+    : 0.10 + 0.95 *
         (0.5 + 0.5 *
             Math.sin(
                 time * 0.002 * star.speed +
