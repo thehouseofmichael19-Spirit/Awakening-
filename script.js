@@ -116,12 +116,14 @@
         function drawStar(star, time) {
 
             var twinkle = reduceMotion.matches
-                ? 1
-                : 0.65 + 0.35 *
-                    Math.sin(
-                        time * 0.001 * star.speed +
-                        star.phase
-                    );
+    ? 1
+    : 0.25 + 0.75 *
+        (0.5 + 0.5 *
+            Math.sin(
+                time * 0.002 * star.speed +
+                star.phase
+            )
+        );
 
             var alpha = Math.max(
                 0,
